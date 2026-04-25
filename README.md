@@ -32,6 +32,9 @@ python pdf_a_mp3.py mi_libro.pdf --voz 2 --velocidad 1.2
 python pdf_a_mp3.py mi_libro.pdf --voz 3 --salida audiolibro.mp3
 ```
 
+<img width="853" height="290" alt="image" src="https://github.com/user-attachments/assets/8a740c71-faa0-4ea6-a825-14414d2a7671" />
+
+
 ## Voces disponibles
 
 | # | Nombre | Acento | Género |
